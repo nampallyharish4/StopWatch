@@ -1,0 +1,16 @@
+body {
+  text-align: center;
+  margin-top: 200px;
+}
+button {
+  margin-left: 10px;
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 60px;
+  border-radius: 20px;
+  font-size: 30px;
+}
+h1 {
+  font-size: 60px;
+}
